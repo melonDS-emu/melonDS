@@ -22,7 +22,7 @@ jobs:
       matrix:
         arch:
           - name: x86_64
-            image: windows-2022
+            image: windows-2025
           - name: arm64
             image: windows-11-arm
 
